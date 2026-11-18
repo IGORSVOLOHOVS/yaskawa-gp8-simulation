@@ -2,6 +2,37 @@
 
 Reverse-engineered on 2026-11-18 from commit `4961b01`. Every requirement below describes behaviour present in the code at that commit, and each one names its source. Behaviour that is claimed in docs or comments but has no implementation is listed apart, in section 3.10. Gaps the code does not answer are in section 9.
 
+<!-- jira-sync:start -->
+Jira: KAN-119
+
+## Tasks
+
+This list is one ticket in Jira project KAN, [KAN-119](https://igorsvolohovs.atlassian.net/browse/KAN-119). Each line is a checkbox there: tick it in Jira and the sync ticks it here; add a checkbox there and it is appended here. Done items are the features described in section 3; open items are what the project declares but the code does not do yet.
+
+- [x] Kinematics (`cpp_solver/include/yaskawa_kinematics.hpp`, `cpp_solver/src/yaskawa_kinematics.cpp`) (section 3.1) <!-- spec-kinematics-cppsolver-include-yaskawakinematics-hpp -->
+- [x] Trajectories (`yaskawa_trajectory.*`, `coroutine_generator.hpp`) (section 3.2) <!-- spec-trajectories-yaskawatrajectory-coroutinegenerator- -->
+- [x] Concurrency utilities (header-only) (section 3.3) <!-- spec-concurrency-utilities-header-only -->
+- [x] Logging and compile-time metadata (section 3.4) <!-- spec-logging-and-compile-time-metadata -->
+- [x] Benchmark executable (`benchmark_cpp`) (section 3.5) <!-- spec-benchmark-executable-benchmarkcpp -->
+- [x] Web dashboard (`cpp_solver/web/`) (section 3.6) <!-- spec-web-dashboard-cppsolver-web -->
+- [x] Manual test harness (`tests/manual/`) (section 3.7) <!-- spec-manual-test-harness-tests-manual -->
+- [x] ROS 2 description and MoveIt configuration (`src/`) (section 3.8) <!-- spec-ros-2-description-and-moveit-configuration-src -->
+- [x] Command line and repository standard (section 3.9) <!-- spec-command-line-and-repository-standard -->
+- [ ] C++26 solver (declared, not implemented) <!-- spec-c-26-solver -->
+- [ ] "C++26 Compile-Time Static Reflection" (declared, not implemented) <!-- spec-c-26-compile-time-static-reflection -->
+- [ ] NVIDIA stdexec senders/receivers (declared, not implemented) <!-- spec-nvidia-stdexec-senders-receivers -->
+- [ ] 1000 Hz control loop with a 60 Hz reader (declared, not implemented) <!-- spec-1000-hz-control-loop-with-a-60-hz-reader -->
+- [ ] MotoROS2 communication (declared, not implemented) <!-- spec-motoros2-communication -->
+- [ ] End-effector targets and real-time trajectory visualisation in the dashboard (declared, not implemented) <!-- spec-end-effector-targets-and-real-time-trajectory-visu -->
+- [ ] `publish`: "Prepare release assets" / "Publish current release version" (declared, not implemented) <!-- spec-publish-prepare-release-assets-publish-current-rel -->
+- [ ] `debug`: "AddressSanitizer/GDB" (declared, not implemented) <!-- spec-debug-addresssanitizer-gdb -->
+- [ ] `.dae` meshes and end-effector tools (declared, not implemented) <!-- spec-dae-meshes-and-end-effector-tools -->
+- [ ] "Unit tests, lint, format" CI step; "commit what the formatter leaves behind" (declared, not implemented) <!-- spec-unit-tests-lint-format-ci-step-commit-what-the-for -->
+- [ ] Throughput figures (620.3M ops/s, 55.6M ops/s); "microsecond-level" kinematics (declared, not implemented) <!-- spec-throughput-figures-620-3m-ops-s-55-6m-ops-s-micros -->
+- [ ] "Zero-allocation LM IK solver" (declared, not implemented) <!-- spec-zero-allocation-lm-ik-solver -->
+
+<!-- jira-sync:end -->
+
 ## 1. Purpose and scope
 
 **Purpose.** The project provides software models of the six-axis Yaskawa Motoman GP8 arm:
